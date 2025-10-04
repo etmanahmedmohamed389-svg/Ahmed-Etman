@@ -1,0 +1,498 @@
+body {
+    background-color: black;
+    margin: 0;
+    font-family: "Atma", system-ui;
+}
+
+.container_header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 20px 25px;
+    margin-bottom: 2rem;
+}
+
+.logo_img {
+    width: 200px;
+}
+
+nav ul {
+    margin-top: 30px;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    padding: 8px 12px;
+    transition: transform 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav ul li:hover {
+    transform: scale(1.2);
+}
+
+.line_decoration {
+    border-bottom: 2.5px solid green;
+    border-radius: 2px;
+    padding-bottom: 2px;
+}
+
+.line_scale:hover {
+    transform: scale(1.2);
+    border-bottom: 2.5px solid green;
+    border-radius: 2px;
+    padding-bottom: 2px;
+}
+
+.icon_head {
+    color: white;
+    margin-top: 30px;
+    padding: 0 25px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.icon_head:hover {
+    transform: scale(1.2);
+    color: green;
+}
+
+.container_main {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 7rem;
+}
+
+.content_main {
+    color: white;
+    width: 35%;
+    font-size: 24px;
+}
+
+.padd_top {
+    margin-top: -25px;
+}
+
+.main_p {
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+
+.btn_main {
+    text-decoration: none;
+    color: green;
+    /* border: 1.5px solid green; */
+    border-radius: 2px;
+    width: 450px;
+    padding: 10px;
+}
+
+.btn_main:hover {
+    color: white;
+    background-color: green;
+    box-shadow: 0 5px 15px rgba(0, 255, 0, 0.2);
+}
+
+.our_product {
+    margin-bottom: 3rem;
+}
+
+.title_product {
+    text-transform: capitalize;
+    text-align: center;
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 4rem;
+}
+
+.our_products_items {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.product {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.spacing {
+    margin: 0 25px;
+}
+
+.img_product {
+    width: 35%;
+    height: 250px;
+}
+
+.title_item {
+    color: white;
+    font-size: 2rem;
+}
+
+.p_product {
+    color: white;
+    font-size: 1.7rem;
+}
+
+.color_icon {
+    color: wheat;
+    padding-right: 9px;
+    cursor: pointer;
+}
+
+
+
+.cal_product {
+    border: 2px solid green;
+    font-size: 2.3rem;
+}
+
+.muns,
+.num,
+.mod {
+    color: white;
+    text-decoration: none;
+    padding: 2rem 01.5rem 8px;
+}
+
+.icon_product {
+    color: green;
+    font-size: 28px;
+    cursor: pointer;
+    padding-left: 10px;
+}
+
+.feedback {
+    margin-top: 9rem;
+    text-align: center;
+}
+
+.title_feedback_top {
+    text-transform: capitalize;
+    color: green;
+    font-size: 3rem;
+    margin-bottom: 4rem;
+}
+
+.feedback_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.arrow_color {
+    color: rgb(127, 219, 127);
+    font-size: 30px;
+    cursor: pointer;
+    transition: color 0.3s;
+    padding: 0 35px;
+}
+
+.arrow_color:hover {
+    color: rgb(88, 185, 88);
+}
+
+.feedback_corner {
+    display: flex;
+    gap: 25px;
+    width: 80%;
+    margin: 0 auto;
+    justify-content: center;
+    overflow: hidden;
+    scroll-behavior: smooth;
+    /* overflow-style: none; */
+    /*خاص بـ Internet Explorer فقط*/
+    scrollbar-width: none;
+    /* خاص بـ Firefox فقط*/
+    
+}
+
+#feedback_slider {
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+}
+
+.feedback1 {
+    background-color: rgb(55, 128, 55);
+    border-radius: 10px;
+    padding: 25px;
+    width: 280px;
+    box-shadow: 0 0 10px rgba(0, 128, 0, 0.3);
+    transition: transform 0.3s;
+    flex: 0 0 280px;
+    scroll-snap-align: start;
+}
+
+.feedback1:hover {
+    transform: translateY(-5px);
+}
+
+.title_feedback {
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.stars {
+    margin-bottom: 15px;
+}
+
+.color_icon {
+    color: lightgray;
+    padding: 0 2px;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.color_icon.active {
+    color: gold;
+}
+
+.p_feedback {
+    color: white;
+    font-size: 1.3rem;
+    line-height: 1.5;
+}
+
+.end {
+    color: white;
+    padding: 50px 80px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    margin-top: 6rem;
+}
+
+.footer_logo {
+    width: 180px;
+    margin-bottom: 4px;
+}
+
+.social_logo h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.social_icons i {
+    font-size: 25px;
+    color: green;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.social_icons i:hover {
+    color: lightgreen;
+}
+
+.shop_corner,
+.company_corner {
+    min-width: 150px;
+}
+
+.shop_corner h3,
+.company_corner h3 {
+    color: green;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 29px;
+    cursor: pointer;
+}
+
+.shop_corner ul,
+.company_corner ul {
+    list-style: none;
+    padding: 0;
+}
+
+.shop_corner li,
+.company_corner li {
+    margin-bottom: 10px;
+}
+
+.shop_corner a,
+.company_corner a {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    transition: color 0.3s;
+}
+
+.shop_corner a:hover,
+.company_corner a:hover {
+    color: green;
+}
+
+.send h2 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    color: green;
+}
+
+.subscribe {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.subscribe input {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    width: 200px;
+}
+
+.subscribe input:hover {
+    border: 2px solid green;
+}
+
+.subscribe button {
+    padding: 10px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.subscribe button:hover {
+    background-color: rgb(42, 167, 42);
+}
+
+
+/* //////////////////////////////////////////////// */
+
+@media (max-width: 992px) {
+    .container_header {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    nav ul {
+        margin-top: 10px;
+    }
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    .icon_header {
+        margin-top: 10px;
+    }
+    .btn_main {
+        padding: 15px;
+        font-size: 18px;
+    }
+}
+
+
+/* //////////////////shop/////////////////////////// */
+
+.shop {
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+}
+
+.container_shop {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.shop_left {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    flex: 1;
+}
+
+.img_left {
+    width: 150px;
+    height: 120px;
+    object-fit: contain;
+    border: 2px solid green;
+    padding: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.shop_mid {
+    flex: 2.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img_mid {
+    object-fit: contain;
+    border: 2px solid green;
+    border-radius: 6px;
+    padding: 35px;
+}
+
+.shop_right {
+    flex: 3;
+}
+
+.shop_content {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.shop_title {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.shop_par {
+    color: white;
+    font-size: 1.1rem;
+    line-height: 3.6;
+    display: inline-block;
+}
+
+.shop_buy {
+    display: inline-block;
+    width: 350px;
+    text-align: center;
+    height: 30px;
+    margin-top: 22px;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: black;
+    border: 2px solid green;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: all 0.3s;
+    background-color: green;
+}
+
+.shop_buy:hover {
+    color: green;
+    background-color: black;
+    box-shadow: 0 5px 15px rgba(0, 255, 0, 0.2);
+}
+html{
+    scroll-behavior: smooth;
+    scroll-padding: 25px;
+}
+.price_product{
+    color: green;
+    font-size: 25px;
+}
